@@ -3,8 +3,7 @@
 広島県の雨雲と雲の動きを、リアルタイムの気象データで **3D地形の上に立体表示** するWebマップです。
 MapMuseum 2027 出展用に制作しました。
 
-- 公開ページ：`https://https://ky314.github.io/hiroshima-sky-3d/`
-- 展示モード：`https://ky314.github.io/hiroshima-sky-3d/?kiosk=1`
+- 公開ページ：`[https://https://ky314.github.io/hiroshima-sky-3d/](https://ky314.github.io/hiroshima-sky-3d/)`
 
 ## できること
 
