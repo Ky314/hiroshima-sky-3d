@@ -24,27 +24,6 @@ MapMuseum 2027 出展用に制作しました。
 - ドラッグ：移動　右ドラッグ／2本指：回転・傾き　ホイール／ピンチ：拡大縮小
 - `Space` 再生／停止　`←` `→` コマ送り　`K` 展示モード　`F` 全画面
 
-## GitHub Pages で公開する手順（ブラウザだけでできます）
-
-1. GitHub にログインし、右上の「＋」→「New repository」。名前を `hiroshima-sky-3d` にして **Public** で作成。
-2. 作成したリポジトリで「Add file」→「Upload files」。このフォルダの `index.html`・`README.md`・`LICENSE`・`.nojekyll` をドラッグ＆ドロップして「Commit changes」。
-   - `.nojekyll` は隠しファイルなので、見えない場合は無くても動きます。
-   - `docs/note-article.md` は note 用の記事下書きです（公開に必須ではありません）。
-3. リポジトリの「Settings」→ 左メニュー「Pages」→「Build and deployment」の Source を **Deploy from a branch**、Branch を **main / (root)** にして Save。
-4. 1〜2分後、同じ画面の上部に公開URL（`https://<ユーザー名>.github.io/hiroshima-sky-3d/`）が表示されます。
-
-> サーバーやビルドは不要です。`index.html` 1枚で動きます（ライブラリはCDNから読み込み）。
-
-## 展示（MapMuseum 2027）での使い方
-
-- URL の末尾に `?kiosk=1` を付けると、起動直後から **展示モード**（パネル非表示・自動再生・ゆっくり回転・視点の自動巡回）になります。マウスやタッチ操作があると自動回転は一時停止し、しばらくすると再開します。
-- 全画面：ページ上で `F` キー、またはブラウザの全画面（Windows は `F11`、Mac は `⌃⌘F`）。
-- Chrome をキオスク起動する例（Windows）：
-  `chrome.exe --kiosk "https://<ユーザー名>.github.io/hiroshima-sky-3d/?kiosk=1"`
-- その他のURLオプション：`?base=pale`（淡色地図）／`?base=night`（ナイト）／`?view=hiroshima`（広島市から開始。`north` `fukuyama` `setouchi` も可）。組み合わせは `?kiosk=1&base=night` のように `&` でつなぎます。
-- **会場ではインターネット接続が必須** です。気象データはその場で取得するため、オフラインでは表示されません。念のため、録画した動画を予備として用意しておくと安心です。
-- 3D表示に WebGL を使います。展示用PCはGPU付き（または内蔵GPUで可）、Chrome / Edge の最新版を推奨します。
-
 ## カスタマイズ
 
 `index.html` の `<script>` 冒頭「設定」に主な値があります。
